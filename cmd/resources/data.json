@@ -1076,6 +1076,13 @@
         "urlMain": "https://hudsonrock.com",
         "username_claimed": "testadmin"
     },
+    "DarkRadar": {
+        "errorMsg": "\"found\":false",
+        "errorType": "message",
+        "url": "https://api.darkradar.com/api/data?searchType=username&searchValue={}",
+        "urlMain": "https://darkradar.com",
+        "username_claimed": "johndoe"
+    },
     "Hugging Face": {
         "errorType": "status_code",
         "url": "https://huggingface.co/{}",
